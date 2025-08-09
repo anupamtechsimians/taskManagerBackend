@@ -7,7 +7,7 @@ module.exports={
         access_key:process.env.ACCESS_KEY,
         secret_key:process.env.SECRET_KEY,
     },
-    db:{string:"postgres://postgres.vcvwcxkkiqjezmzqznck:AnupamsuperbasePassword@aws-0-ap-south-1.pooler.supabase.com:6543/postgres",
+    db:{string:"postgresql://neondb_owner:npg_CZN3azj2udwA@ep-aged-voice-a1zm8zha-pooler.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require",
       conf:{
       pool: {
         max: 10, 

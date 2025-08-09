@@ -26,6 +26,6 @@ app.use((err, req, res, next) => {
 //   .then(() => console.log('Database tables created'))
 //   .catch((error) => console.error('Error creating database tables:', error));
 
-app.listen(4000, () => {
+app.listen(4001, () => {
   console.log('Server listening on port 3000');
 });
