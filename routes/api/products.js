@@ -10,6 +10,6 @@ const updateUser = require("../../controllers/products/update");
 router.get("/", getUsers);
 router.patch("/:id", validateToken, updateUser);
 router.post("/",validateToken, createUser);
-router.get("/:id", validateToken, getUser);
+router.get("/:id", getUser);
 
 module.exports = router;
